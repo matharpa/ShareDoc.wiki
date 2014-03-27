@@ -5,6 +5,8 @@ New MT4 build 600 and above has new Data Folder to store your Expert Advisor and
 3. In this folder you will find a folder named "MQL4", click on it.
 4. Inside the "MQL4" folder there will be a folder named "Experts", click on this folder.
 5. After you are in the "Experts" folder, you can copy the Expert Advisor files into this folder.
+4. Inside the "MQL4" folder there will be a folder named "Indicators", click on this folder.
+5. After you are in the "Indicators" folder, you can copy the Indicator files into this folder.
 6. After you copy the EA/Indicator files into "Experts"/"Indicators" folder, close your MT4, and then open again your MT4.
 
 Now you can see your EA or Indicator in the Navigator window.
